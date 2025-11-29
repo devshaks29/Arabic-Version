@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>بونساي — شجرة البونساي</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+  <style>
+    /* Basic reset */
+    :root{--bg:#f5f3f0;--muted:#6b7280;--dark:#111827;--card:#ffffff}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans Arabic","Helvetica Neue",Arial;line-height:1.4;color:var(--dark);background:var(--bg)}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+
+    /* layout */
+    .container{max-width:1200px;margin:0 auto;padding:0 1rem}
+    header{background:#fff;border-bottom:1px solid #e5e7eb}
+    .header-row{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+    .brand{display:flex;align-items:center;gap:.5rem}
+    .brand .logo{height:40px;width:40px;border-radius:50%;border:2px solid #111827;display:flex;align-items:center;justify-content:center;font-weight:600}
+    nav{display:none}
+    @media(min-width:768px){nav{display:flex;gap:1.5rem;align-items:center}}
+    select{padding:.25rem .5rem;border:1px solid #d1d5db;border-radius:6px}
+
+    /* hero */
+    .hero{padding:4rem 0}
+    .grid{display:grid;gap:1.5rem}
+    .cols-2{grid-template-columns:1fr}
+    @media(min-width:768px){.cols-2{grid-template-columns:1fr 1fr}}
+    h1{font-size:3.25rem;font-weight:300;margin:0 0 1rem}
+    h2{font-size:2rem;font-weight:300;margin:0 0 1rem}
+    p{margin:0 0 1rem;color:var(--muted)}
+    .buttons{display:flex;gap:.75rem;margin-top:1rem}
+    .btn{padding:.75rem 1.25rem;border-radius:8px;border:0;cursor:pointer}
+    .btn.primary{background:#111827;color:#fff}
+    .btn.outline{background:transparent;border:1px solid #111827}
+
+    .stats{display:flex;gap:2rem;margin-top:1.25rem}
+    .stat{min-width:80px}
+    .stat .num{font-size:1.75rem;font-weight:300}
+    .stat .label{font-size:.9rem;color:var(--muted)}
+
+    /* sections */
+    section{padding:3rem 0}
+    .card-img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+    .media{position:relative;background:#111827;border-radius:6px;overflow:hidden}
+    .media .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+    .media .play .circle{height:64px;width:64px;border-radius:50%;background:#d2d8e3;display:flex;align-items:center;justify-content:center}
+
+    /* grid helpers */
+    .grid-2{display:grid;grid-template-columns:1fr;gap:1.5rem}
+    @media(min-width:768px){.grid-2{grid-template-columns:1fr 1fr}}
+    .grid-3{display:grid;grid-template-columns:1fr;gap:1.5rem}
+    @media(min-width:768px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+    .grid-4{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+    @media(min-width:768px){.grid-4{grid-template-columns:repeat(4,1fr)}}
+
+    /* footer */
+    footer{background:#0f1724;color:#e5e7eb;padding:2.5rem 0}
+    .footer-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
+    @media(min-width:768px){.footer-grid{grid-template-columns:repeat(4,1fr)}}
+    .footer small{color:#9ca3af}
+
+    /* utility */
+    .rounded-sm{border-radius:6px}
+    .shadow{box-shadow:0 6px 20px rgba(2,6,23,.08)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-row">
+        <div class="brand">
+          <div class="logo">بونساي</div>
+        </div>
+        <nav>
+          <a href="#">المشروع</a>
+          <a href="#">الموقع</a>
+          <a href="#">التصميم</a>
+          <a href="#">النادي</a>
+          <a href="#">الفيديو</a>
+          <a href="#">الاتصال</a>
+          <a href="#">المعرض</a>
+        </nav>
+        <div>
+          <select aria-label="language">
+            <option>العربية</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container grid cols-2">
+        <div>
+          <p style="letter-spacing:.18em;color:var(--muted);font-size:.9rem">مرحباً بكم في بونساي</p>
+          <h1>شجرة البونساي</h1>
+          <p>
+            عمل فني حي يجسد الانسجام بين الطبيعة والشكل. تمثل شجرة البونساي، بجذورها العميقة في الثقافة اليابانية، رمزاً للصبر والتوازن والجمال.
+          </p>
+          <p>
+            كل شجرة بونساي هي تحفة فنية فريدة، يتم تشكيلها بعناية بمرور الوقت. إنها تجسيد للوئام، حيث تخلق مساحات هادئة توفر الهدوء والصفاء الذهني لأولئك الذين يسعون للتواصل مع جوهر الطبيعة.
+          </p>
+          <div class="buttons">
+            <button class="btn primary">اكتشف المزيد</button>
+            <button class="btn outline">تواصل معنا</button>
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="num">١٣٥</div><div class="label">الوحدات</div></div>
+            <div class="stat"><div class="num">١١</div><div class="label">الطوابق</div></div>
+            <div class="stat"><div class="num">٣</div><div class="label">المرافق</div></div>
+          </div>
+        </div>
+        <div style="min-height:380px;">
+          <img class="card-img rounded-sm" src="https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/render/image/public/document-uploads/bonsai-image-1763991779060.png?width=8000&height=8000&resize=contain" alt="شجرة بونساي">
+        </div>
+      </div>
+    </section>
+
+    <!-- Oasis -->
+    <section style="background:#fff">
+      <div class="container grid cols-2">
+        <div style="min-height:300px;">
+          <img class="card-img rounded-sm" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=800&q=80" alt="واحة الصفاء">
+        </div>
+        <div>
+          <h2>واحة الصفاء</h2>
+          <p>انغمس في الهدوء مع واحة الصفاء، ملاذ مصمم لتوفير السلام والطمأنينة. تدعوك هذه المساحة إلى الهروب من صخب الحياة اليومية والعثور على العزاء في جمال الطبيعة الهادئ.</p>
+          <p>كل عنصر يتم تنظيمه بعناية لتعزيز شعور بالهدوء، من الإضاءة الناعمة إلى التصميم البسيط. واحة الصفاء هي المكان الذي يمكنك فيه التأمل والاسترخاء وإعادة الاتصال بنفسك الداخلية.</p>
+          <p>سواء كنت تبحث عن لحظة من الصمت أو ملاذ طويل الأمد، توفر هذه الواحة البيئة المثالية للتجديد والتأمل. إنها مساحة حيث يمكن للوقت أن يتباطأ، ويمكن للعقل أن يجد السكينة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videos -->
+    <section style="background:#111827;color:#fff">
+      <div class="container">
+        <h2 style="color:#fff">الفيديوهات</h2>
+        <div style="margin-top:1.5rem">
+          <div class="grid-2" style="margin-bottom:2rem;align-items:center">
+            <div class="media" style="height:300px;background:#374151">
+              <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800&q=80" alt="الصفاء" style="width:100%;height:100%;object-fit:cover;">
+              <div class="play"><div class="circle">▶</div></div>
+            </div>
+            <div>
+              <h3 style="color:#fff">الصفاء</h3>
+              <p style="color:#d1d5db">اختبر جوهر الهدوء من خلال هذه الرحلة البصرية. يستكشف هذا الفيديو المبادئ الجمالية للتصميم الياباني، حيث تخلق البساطة والطبيعة انسجاماً يغذي الروح ويجلب السلام الداخلي.</p>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:2rem;align-items:center">
+            <div class="media" style="height:300px;background:#374151">
+              <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80" alt="قصة بسيطة" style="width:100%;height:100%;object-fit:cover;">
+              <div class="play"><div class="circle">▶</div></div>
+            </div>
+            <div>
+              <h3 style="color:#fff">قصة بسيطة</h3>
+              <p style="color:#d1d5db">تكشف قصة بسيطة عن العمق الذي يكمن في البساطة. من خلال التصميم البسيط والمواد الطبيعية، يروي كل ركن من أركان هذه المساحة قصة الأناقة الهادئة والجمال الخالد الذي يتجاوز الاتجاهات.</p>
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:2rem;align-items:center">
+            <div class="media" style="height:300px;background:#374151">
+              <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80" alt="شهرة عالمية" style="width:100%;height:100%;object-fit:cover;">
+              <div class="play"><div class="circle">▶</div></div>
+            </div>
+            <div>
+              <h3 style="color:#fff">شهرة عالمية</h3>
+              <p style="color:#d1d5db">اكتشف التميز المعماري الذي حاز على إشادة دولية. يسلط هذا الفيديو الضوء على التصميم الحائز على جوائز الذي يمزج بين التقاليد اليابانية والابتكار الحديث، مما يخلق مساحات تلهم وترفع.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architect -->
+    <section style="background:#fff">
+      <div class="container grid cols-2" style="align-items:start">
+        <div style="min-height:300px;background:#f3f4f6;padding:0;border-radius:6px;overflow:hidden;">
+          <img src="https://i.ibb.co.com/gMpwJnmm/Screenshot-5-removebg-preview.png" alt="المهندس المعماري" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1)">
+        </div>
+        <div>
+          <h2>المهندس المعماري الياباني</h2>
+          <p class="muted">تعرف على العقل الرائد وراء هذا التصميم الاستثنائي. مع عقود من الخبرة في العمارة اليابانية، يجمع معمارنا بين المبادئ التقليدية والرؤية المعاصرة لإنشاء مساحات لها صدى عميق مع روح الإنسان.</p>
+          <p class="muted">تتميز فلسفته بالإيمان بأن العمارة يجب أن تعزز العلاقة بين الناس وبيئتهم. من خلال الاهتمام الدقيق بالتفاصيل واحترام الطبيعة، يصمم مساحات ليست وظيفية فحسب، بل تعزز أيضاً الرفاهية.</p>
+          <p class="muted">تعكس كل مشروع التزامه بالحرفية والاستدامة والجمال الخالد. من خلال عمله، يسعى لإلهام تقدير أعمق للأشياء البسيطة والعميقة في الحياة.</p>
+          <p class="muted">عمله معترف به دولياً، حيث حصل على العديد من الجوائز المرموقة وظهر في المنشورات المعمارية الرائدة حول العالم. إن تفانيه في الفن يتجلى في كل مساحة يخلق.</p>
+
+          <div style="border-top:1px solid #e5e7eb;padding-top:1rem;margin-top:1rem">
+            <div style="font-size:1.25rem;font-weight:300">آكيرا</div>
+            <div style="color:var(--muted);letter-spacing:.12em">كواساكي</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exceptional Design -->
+    <section class="exceptional-design">
+  <div class="container">
+    <h2 class="section-title">تصميم استثنائي</h2>
+
+    <div class="design-grid">
+
+      <!-- Card 1 -->
+      <div class="design-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1080" alt="التصميم المعماري" />
+
+        <h3 class="design-title">التصميم المعماري</h3>
+        <p class="design-text">
+          نحن نقدم حلول هندسية عالية الكفاءة تعتمد على تقنيات التصميم الحديثة، مما يضمن
+          إنشاء مساحات مبتكرة تجمع بين الجاذبية والعملية.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="design-card">
+        <img src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?q=80&w=1080" alt="التوجه المستقبلي" />
+
+        <h3 class="design-title">التوجه المستقبلي</h3>
+        <p class="design-text">
+          نستخدم أحدث الأدوات المعمارية لصناعة تصاميم مستقبلية تتوافق مع المعايير التقنية
+          الجديدة وتمنحك أداءً أفضل في كل التفاصيل.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+   <!-- Clubhouse Section -->
+    <section class="clubhouse-section">
+      <div class="container">
+
+        <h2 class="title">النادي</h2>
+
+        <!-- --- First Row: 3 Image Cards --- -->
+        <div class="card-grid">
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="غرفة اليوغا">
+          </div>
+
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="حديقة الزن">
+          </div>
+
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600&q=80" alt="منطقة التأمل">
+          </div>
+        </div>
+
+        <!-- --- Paragraph --- -->
+        <p class="clubhouse-text">
+          يوفر النادي مجموعة من المرافق المصممة لتعزيز الرفاهية والمجتمع. من غرفة اليوغا الهادئة إلى حديقة الزن المنعشة، تدعو كل مساحة إلى الاسترخاء والتأمل والتواصل مع الآخرين الذين يشاركونك تقديرك للجمال والهدوء.
+        </p>
+
+        <!-- --- Second Row: 3 Cards Again --- -->
+        <div class="card-grid">
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="المساحة ١">
+          </div>
+
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=600&q=80" alt="المساحة ٢">
+          </div>
+
+          <div class="img-card">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" alt="المساحة ٣">
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Before footer -->
+    <!-- Pre-footer: Featured + Info + Quick Cards -->
+<section class="pre-footer" aria-label="Featured location">
+  <div class="container pre-footer__row">
+    <div class="pre-footer__media">
+      <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1200&q=80" alt="موقع نابض بالحياة" />
+    </div>
+
+    <div class="pre-footer__content">
+      <h3 class="pre-footer__title">موقع نابض بالحياة</h3>
+
+      <p class="pre-footer__desc">
+        يقع المشروع في قلب المدينة، مما يوفر توازناً مثالياً بين الحركة الحضرية والهدوء الطبيعي. سهولة الوصول إلى المواصلات، المتاجر، والمناطق الثقافية تجعل هذا الموقع مثالياً للسكن أو الاستثمار.
+      </p>
+
+      <ul class="pre-footer__list">
+        <li>قرب المحطات: محطة مترو على بعد ٥ دقائق</li>
+        <li>التسوق والترفيه: مول ومناطق مطاعم في الجوار</li>
+        <li>المساحات الخضراء: حدائق وممرات للمشي قريبة</li>
+        <li>خدمات المجتمع: مدارس، مستشفيات ومراكز خدمات</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container pre-footer__cards">
+    <div class="quick-card">٥ دقائق<br><span>إلى المترو</span></div>
+    <div class="quick-card">٣ دقائق<br><span>إلى المتنزه</span></div>
+    <div class="quick-card">١٠ دقائق<br><span>إلى وسط المدينة</span></div>
+    <div class="quick-card">٧ دقائق<br><span>إلى المحلات</span></div>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem">
+            <div class="logo" style="height:40px;width:40px;border-radius:50%;border:2px solid #fff;display:flex;align-items:center;justify-content:center">بونساي</div>
+          </div>
+          <p style="color:#9ca3af">تصميم معماري ياباني استثنائي يجمع بين التقاليد والحداثة</p>
+        </div>
+        <div>
+          <h4 style="font-size:.95rem;letter-spacing:.06em">عن المشروع</h4>
+          <ul style="padding:0;list-style:none;margin:0;margin-top:.5rem;color:#9ca3af">
+            <li><a href="#">التصميم</a></li>
+            <li><a href="#">المهندس المعماري</a></li>
+            <li><a href="#">المرافق</a></li>
+            <li><a href="#">الموقع</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="font-size:.95rem;letter-spacing:.06em">المعلومات</h4>
+          <ul style="padding:0;list-style:none;margin:0;margin-top:.5rem;color:#9ca3af">
+            <li><a href="#">معرض الصور</a></li>
+            <li><a href="#">الفيديوهات</a></li>
+            <li><a href="#">خطط الطوابق</a></li>
+            <li><a href="#">الأسعار</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 style="font-size:.95rem;letter-spacing:.06em">تواصل معنا</h4>
+          <ul style="padding:0;list-style:none;margin:0;margin-top:.5rem;color:#9ca3af">
+            <li>البريد الإلكتروني: info@bonsai.com</li>
+            <li>الهاتف: ١٢٣-٤٥٦-٧٨٩٠</li>
+            <li>العنوان: طوكيو، اليابان</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(255,255,255,.06);margin-top:1rem;padding-top:1rem;display:flex;flex-direction:column;gap:.5rem">
+        <div style="color:#9ca3af">© ٢٠٢٤ بونساي. جميع الحقوق محفوظة.</div>
+        <div style="display:flex;gap:1rem">
+          <a href="#" style="color:#9ca3af">سياسة الخصوصية</a>
+          <a href="#" style="color:#9ca3af">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="test.js"></script>
+</body>
+</html>

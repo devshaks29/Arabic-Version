@@ -1,0 +1,244 @@
+/* Section background */
+.exceptional-design {
+  background: #f3f2ed;
+  padding: 70px 0;
+  direction: rtl;
+  font-family: "Tahoma", sans-serif;
+}
+
+/* Container */
+.exceptional-design .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Title */
+.section-title {
+  font-size: 26px;
+  color: #555;
+  font-weight: 400;
+  margin-bottom: 50px;
+}
+
+/* Grid layout */
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Card */
+.design-card {
+  text-align: center;
+}
+
+/* Image styling */
+.design-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Card title */
+.design-title {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #444;
+  font-weight: 500;
+}
+
+/* Card paragraph */
+.design-text {
+  margin-top: 10px;
+  color: #777;
+  line-height: 1.9;
+  font-size: 14px;
+  padding: 0 15px;
+}
+
+
+
+
+
+/* Structure */
+.clubhouse-section {
+  background: #fff;
+  padding: 3rem 0;
+  direction: rtl;
+  text-align: right;
+  font-family: "Tajawal", sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Title */
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Image Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Image Cards */
+.img-card {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 6px;
+  position: relative;
+  background: #ddd;
+}
+
+.img-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Paragraph */
+.clubhouse-text {
+  max-width: 65ch;
+  margin: 1.5rem auto;
+  color: #6b7280;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .img-card {
+    height: 180px;
+  }
+}
+
+
+
+
+/* PRE-FOOTER SECTION */
+.pre-footer {
+  direction: rtl;
+  background: var(--bg, #f5f3f0);
+  padding: 48px 0;
+  color: var(--dark, #111827);
+}
+
+.pre-footer__row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+/* two-column on medium+ */
+@media (min-width: 768px) {
+  .pre-footer__row {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+.pre-footer__media img{
+  width:100%;
+  height:100%;
+  max-height:360px;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.06);
+}
+
+/* Content (right column) */
+.pre-footer__content {
+  padding: 6px 4px;
+}
+
+.pre-footer__title{
+  font-size: 1.25rem;
+  margin: 0 0 8px;
+  font-weight: 300;
+  color: var(--dark, #111827);
+}
+
+.pre-footer__desc{
+  color: #6b7280;
+  margin: 0 0 12px;
+  line-height: 1.6;
+  max-width: 48ch;
+}
+
+/* bullet list */
+.pre-footer__list{
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  color: #6b7280;
+  display: grid;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+.pre-footer__list li::before{
+  content: "•";
+  color: #9ca3af;
+  display:inline-block;
+  width:1.2rem;
+  margin-left:6px;
+  transform:translateY(-1px);
+}
+
+/* Quick cards row */
+.pre-footer__cards{
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* four in row on medium+ */
+@media (min-width: 768px) {
+  .pre-footer__cards{
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+}
+
+.quick-card {
+  background: #fff;
+  border: 1px solid #e6e6e8;
+  padding: 18px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 300;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.04);
+  cursor: default;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.quick-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(2,6,23,0.08);
+}
+.quick-card span {
+  display:block;
+  margin-top:6px;
+  font-size: .85rem;
+  color: #6b7280;
+}
